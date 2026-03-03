@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shabeg Singh Gill</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a class="nav-logo" href="#hero">SSG</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1 class="hero-name">Shabeg Singh Gill</h1>
+      <p class="hero-tagline typed-text" id="typedText"></p>
+
+    </div>
+    <div class="hero-scroll">
+      <a href="#about"><i class="fas fa-chevron-down"></i></a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a Computer Science graduate student at <strong>Johns Hopkins University</strong>,
+            passionate about machine learning, natural language processing, and building intelligent AI systems.
+          </p>
+          <p>
+            My research and industry experience spans <strong>anomaly detection</strong>, <strong>LLM-powered agents</strong>,
+            <strong>RAG frameworks</strong>, <strong>NLP for social media analysis</strong> and <strong>ML for healthcare</strong>. I've contributed to
+            peer-reviewed publications and been granted multiple patents.
+          </p>
+          <p>
+            Beyond research, I enjoy bridging the gap between cutting-edge ML models and real-world deployments —
+            from containerised microservices to autonomous agentic workflows.
+          </p>
+          <div class="about-cards">
+            <div class="about-card"><i class="fas fa-graduation-cap"></i><span>M.S.E. Computer Science</span><small>Johns Hopkins University</small></div>
+            <div class="about-card"><i class="fas fa-map-marker-alt"></i><span>Baltimore, MD</span><small>United States</small></div>
+            <div class="about-card"><i class="fas fa-flask"></i><span>ML / NLP / AI Research</span><small>5+ years experience</small></div>
+          </div>
+        </div>
+        <div class="about-social">
+          <h3>Find me on</h3>
+          <ul class="social-list">
+            <li><a href="mailto:sgill15@jh.edu"><i class="fas fa-envelope"></i> sgill15@jh.edu</a></li>
+            <li><a href="https://www.linkedin.com/in/shabeggill" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+            <li><a href="https://github.com/shabeg19388" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a></li>
+            <li><a href="https://scholar.google.com/citations?user=kcevdkoAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Google Scholar</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Master of Science in Engineering (M.S.E.), Computer Science</h3>
+                <p class="institution">Johns Hopkins University &mdash; Baltimore, MD</p>
+              </div>
+              <span class="timeline-date">Aug 2024 &ndash; May 2026</span>
+            </div>
+            <!-- <p class="gpa">GPA: <strong>3.82 / 4.0</strong></p> -->
+            <p><strong>Teaching Assistant:</strong> EN601.615 &ndash; Databases</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Bachelor of Technology, Computer Science &amp; Social Sciences</h3>
+                <p class="institution">Indraprastha Institute of Information Technology, Delhi (IIITD)</p>
+              </div>
+              <span class="timeline-date">Aug 2019 &ndash; June 2023</span>
+            </div>
+            <!-- <p class="gpa">GPA: <strong>3.67 / 4.0</strong></p> -->
+            <p><strong>Teaching Assistant:</strong> CSE343 Machine Learning &bull; MTH377 Convex Optimization</p>
+            <!-- <p><strong>Leadership:</strong> B.Tech Representative, Student Senate &bull; CompSoc Vice-Chairperson, IEEE IIITD Executive Committee</p> -->
+            <!-- <p class="coursework"><strong>Coursework:</strong> Data Structures &amp; Algorithms, Probability &amp; Statistics, Operating Systems, Multivariate Calculus, DBMS, Machine Learning, Statistical ML, Information Retrieval, Computing for Medicine, Deep Learning</p> -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title">Work Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot accent"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Data Science Intern &mdash; AI/ML Team</h3>
+                <p class="institution">Applied Materials &bull; USA</p>
+              </div>
+              <span class="timeline-date">June 2025 &ndash; Aug 2025</span>
+            </div>
+            <ul>
+              <li>Built defect detection and segmentation pipelines for chemical mechanical polishing rings using anomaly detection models (U-Flow, PatchCore). Achieved highest F1 of <strong>0.97</strong> with U-Flow + ×20 magnification, automating inspection.</li>
+              <li>Harnessed a <strong>Retrieval Augmented Generation (RAG)</strong> framework to reduce non-compliances and identify root causes.</li>
+              <li>Developed an autonomous deep-research system leveraging agentic frameworks: <strong>LangChain, LangGraph, CrewAI</strong>.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Anomaly Detection</span><span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">CrewAI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot accent"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Summer Trainee &mdash; Information Technology Services</h3>
+                <p class="institution">Grant Thornton &bull; India</p>
+              </div>
+              <span class="timeline-date">Apr 2024 &ndash; July 2024</span>
+            </div>
+            <ul>
+              <li>Used <strong>Microsoft Azure</strong> to automate responses to client-based questionnaires for the Information Security team.</li>
+              <li>Leveraged <strong>Azure Blob Storage</strong> (knowledge base), <strong>Azure AI Search</strong> (semantic indexing &amp; querying), and <strong>Azure OpenAI GPT-3.5 Turbo</strong> for language modeling.</li>
+              <li>Deployed a chatbot via <strong>Azure AI Studio</strong> and tested model performance end-to-end.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Azure</span><span class="tag">Azure AI Search</span><span class="tag">Azure OpenAI</span><span class="tag">GPT-3.5</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot accent"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Research Intern</h3>
+                <p class="institution">Chandigarh College of Engineering &amp; Technology (CCET) &bull; India</p>
+              </div>
+              <span class="timeline-date">Sep 2020 &ndash; Aug 2023</span>
+            </div>
+            <ul>
+              <li>Evaluated sustainability of India's COVID-19 vaccination drive via fine-tuned LSTM architectures; training error of <strong>7.74%</strong> (dose 1) and <strong>-11.7%</strong> (dose 2) — published in <em>Wireless Personal Communications, Springer 2023</em>.</li>
+              <li>Built an ML framework for early-onset cardiovascular disease forecasting on 70,000 patient records; <strong>88.91% accuracy</strong> with XGBoost, surpassing prior SOTA (85%).</li>
+              <li>Additional publications: Software Defined Networks &amp; IoT, GANs for Text-to-Image Synthesis.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">LSTM</span><span class="tag">XGBoost</span><span class="tag">Healthcare ML</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot accent"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Research Intern</h3>
+                <p class="institution">Cyber Security Research Centre, Punjab Engineering College (PEC) &bull; India</p>
+              </div>
+              <span class="timeline-date">Jan 2021 &ndash; Dec 2022</span>
+            </div>
+            <ul>
+              <li>Extracted and analysed tweets on Taliban's takeover of Afghanistan using ANOVA and Chi-Square feature selection.</li>
+              <li>Compared models in Single-Domain (National Crisis) and Cross-Domain (National Crisis + Healthcare) settings.</li>
+              <li>DL models outperformed ML models in cross-domain; <strong>BERT achieved 96.3% accuracy, F1 95.7</strong> — published at CSCI, IEEE 2022.</li>
+              <li>Filed patent application for a Novel Face Mask using Electret Fibres.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">BERT</span><span class="tag">NLP</span><span class="tag">Twitter Analysis</span><span class="tag">Cross-Domain</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot accent"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Data Science Intern</h3>
+                <p class="institution">Logically &bull; United Kingdom</p>
+              </div>
+              <span class="timeline-date">Dec 2021 &ndash; June 2022</span>
+            </div>
+            <ul>
+              <li>Conducted sentiment analysis on the Kashmir territorial conflict using lexicons (NRC &amp; VADER) and ML models; max accuracy <strong>87.6%</strong> (NRC) and <strong>85.6%</strong> (MultinomialNB).</li>
+              <li>Enhanced feature engineering with user-oriented and network-oriented features (follower count, retweets, likes).</li>
+              <li>Deployed extended research work using <strong>FastAPI</strong>.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Sentiment Analysis</span><span class="tag">FastAPI</span><span class="tag">NLP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot accent"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Software Development Intern</h3>
+                <p class="institution">Harman Kardon &bull; India</p>
+              </div>
+              <span class="timeline-date">May 2021 &ndash; July 2021</span>
+            </div>
+            <ul>
+              <li>Built a cashier-less SmartShop Solution for Samsung enabling self-checkout with <strong>RFID</strong> item tracking.</li>
+              <li>Used <strong>Spring Boot</strong> for backend with MySQL database migration; created data pipelines via <strong>Apache Airflow</strong>.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">Apache Airflow</span><span class="tag">RFID</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Academic Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-database"></i></div>
+          <h3>Automating Data Quality</h3>
+          <p class="project-org">TavLab, IIITD &mdash; <span>Jan 2022 &ndash; Sep 2023</span></p>
+          <p>Deployed a <strong>Streamlit</strong> framework to assess healthcare dataset quality using computational ingredients (multicollinearity, uniformity, skewness). Used DHS Worldwide and Kaggle datasets; performed mutation experiments and computed final quality scores via ML techniques.</p>
+          <div class="tag-row">
+            <span class="tag">Streamlit</span><span class="tag">Healthcare Data</span><span class="tag">ML</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-comment-dots"></i></div>
+          <h3>Attention-Worthy Tweet Detection</h3>
+          <p class="project-org">Laboratory of Computational Social Systems (LCS2), IIITD &mdash; <span>Jan 2022 &ndash; May 2023</span></p>
+          <p>Proposed a framework to assess tweet significance for policy-maker notification. Augmented Clef2022Dataset via manual annotation. Introduced <strong>BERD</strong> — a fine-tuned BERT model with dynamic weight adjustment — surpassing SOTA with F1 scores of <strong>85.59</strong> and <strong>83.29</strong>.</p>
+          <div class="tag-row">
+            <span class="tag">BERT</span><span class="tag">Transformers</span><span class="tag">Tweet Classification</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-pencil-alt"></i></div>
+          <h3>Automated Practice Paper Generation for JEE</h3>
+          <p class="project-org">Jan 2022 &ndash; May 2022</p>
+          <p>Designed a <strong>Streamlit</strong> app generating personalised practice questions for JEE aspirants based on performance. Incorporated <strong>BM25</strong> and Cosine Similarity for document ranking and relevant material suggestion; questions updated adaptively.</p>
+          <div class="tag-row">
+            <span class="tag">Streamlit</span><span class="tag">BM25</span><span class="tag">Information Retrieval</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section id="publications" class="section">
+    <div class="container">
+      <h2 class="section-title">Research Publications &amp; Patents</h2>
+      <div class="pub-list">
+
+        <div class="pub-item">
+          <span class="pub-badge">Journal</span>
+          <div class="pub-body">
+            <h3>Evaluating the Sustainable COVID-19 Vaccination Framework of India Using Recurrent Neural Networks</h3>
+            <p class="pub-venue"><em>Wireless Personal Communications</em>, Springer &bull; 2023</p>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <span class="pub-badge">Book Chapter</span>
+          <div class="pub-body">
+            <h3>SDN-Aided Edge Computing-Enabled AI for IoT and Smart Cities</h3>
+            <p class="pub-venue"><em>SDN-Supported Edge-Cloud Interplay for Next Generation Internet of Things</em>, pp. 41–70, Chapman and Hall/CRC &bull; 2022</p>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <span class="pub-badge">Conference</span>
+          <div class="pub-body">
+            <h3>Multi Class Classification of Online Radicalization Using Transformer Models</h3>
+            <p class="pub-venue"><em>International Conference on Computational Science and Computational Intelligence (CSCI)</em>, IEEE &bull; 2022</p>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <span class="pub-badge">Patent</span>
+          <div class="pub-body">
+            <h3>Novel Face Mask Using Electret Fibres</h3>
+            <p class="pub-venue">Patent application filed &bull; Cyber Security Research Centre, PEC</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+      <div class="skills-grid">
+
+        <div class="skill-group">
+          <h3><i class="fas fa-code"></i> Programming Languages</h3>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Java</span><span class="tag">C++</span><span class="tag">C#</span>
+            <span class="tag">R</span><span class="tag">SQL</span><span class="tag">JavaScript</span><span class="tag">MATLAB</span>
+            <span class="tag">HTML5</span><span class="tag">XML</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3><i class="fas fa-brain"></i> ML / AI Frameworks</h3>
+          <div class="tag-row">
+            <span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">Keras</span>
+            <span class="tag">HuggingFace</span><span class="tag">scikit-learn</span><span class="tag">spaCy</span>
+            <span class="tag">NLTK</span><span class="tag">LangChain</span><span class="tag">LangGraph</span>
+            <span class="tag">CrewAI</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3><i class="fas fa-chart-bar"></i> Data Science Libraries</h3>
+          <div class="tag-row">
+            <span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">SciPy</span>
+            <span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">BeautifulSoup</span>
+            <span class="tag">Selenium</span><span class="tag">Scrapy</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3><i class="fas fa-server"></i> Web / Backend / DevOps</h3>
+          <div class="tag-row">
+            <span class="tag">FastAPI</span><span class="tag">Spring</span><span class="tag">React</span>
+            <span class="tag">Angular</span><span class="tag">Vue</span><span class="tag">jQuery</span>
+            <span class="tag">Docker</span><span class="tag">CI/CD</span><span class="tag">DevOps</span>
+            <span class="tag">Apache Airflow</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3><i class="fas fa-cloud"></i> Cloud &amp; Platforms</h3>
+          <div class="tag-row">
+            <span class="tag">Microsoft Azure</span><span class="tag">Azure OpenAI</span>
+            <span class="tag">Azure AI Search</span><span class="tag">Azure Blob Storage</span>
+            <span class="tag">SaaS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container contact-container">
+      <h2 class="section-title"><a href="mailto:sgill15@jh.edu">Get In Touch</a></h2>
+      <p class="contact-sub">Whether it's a research collaboration, an internship opportunity, or just a friendly chat — my inbox is always open.</p>
+      <a href="mailto:sgill15@jh.edu" class="btn btn-primary btn-large"><i class="fas fa-paper-plane"></i> Say Hello</a>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/shabeggill" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/shabeggill" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://scholar.google.com" target="_blank" rel="noopener" title="Google Scholar"><i class="fas fa-book-open"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Designed &amp; built by <strong>Shabeg Singh Gill</strong> &bull; 2026</p>
+    <p><small>Hosted on <a href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages</a></small></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
